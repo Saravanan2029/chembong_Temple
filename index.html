@@ -1,0 +1,866 @@
+<!DOCTYPE html>
+<html lang="ta">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ஸ்ரீ மகா மாரியம்மன் திருக்கோவில் — லாடங் செம்போங், ரெம்பாவ்</title>
+<meta name="description" content="Sri Maha Mariamman Temple, Ladang Chembong, Rembau, Negeri Sembilan. வழிபாட்டு நேரம், திருவிழாக்கள், அறிவிப்புகள்.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Marcellus&family=Catamaran:wght@400;600;800&family=Mulish:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --maroon:#4A0E14;
+  --vermilion:#B3251E;
+  --gold:#E8A81D;
+  --gold-soft:#F2CE7B;
+  --cream:#FBF4E6;
+  --ink:#33161A;
+  --leaf:#3E6B3A;
+  --display:'Marcellus',serif;
+  --tamil:'Catamaran',sans-serif;
+  --body:'Mulish',sans-serif;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:var(--body);color:var(--ink);background:var(--cream);line-height:1.7;font-size:16.5px}
+img{max-width:100%;display:block}
+a{color:var(--vermilion)}
+.container{max-width:1100px;margin:0 auto;padding:0 24px}
+
+/* ---------- Language switching ---------- */
+.L{display:none}
+body[data-lang="ta"] .L[lang="ta"]{display:revert}
+body[data-lang="en"] .L[lang="en"]{display:revert}
+body[data-lang="ms"] .L[lang="ms"]{display:revert}
+[lang="ta"]{font-family:var(--tamil)}
+h1 [lang="ta"],h2 [lang="ta"],h3 [lang="ta"]{font-weight:800}
+.lang-switch{display:flex;gap:6px;align-items:center;margin-left:18px}
+.lang-switch button{
+  background:transparent;border:1px solid rgba(242,206,123,.5);color:var(--gold-soft);
+  padding:4px 10px;border-radius:999px;font-size:.78rem;font-weight:700;cursor:pointer;
+  font-family:var(--tamil);letter-spacing:.02em;transition:all .15s ease;
+}
+.lang-switch button:hover{border-color:var(--gold)}
+.lang-switch button.active{background:var(--gold);color:var(--maroon);border-color:var(--gold)}
+
+/* ---------- Header ---------- */
+header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(74,14,20,.96);backdrop-filter:blur(6px);
+  border-bottom:2px solid var(--gold);
+}
+.nav{display:flex;align-items:center;justify-content:space-between;padding:12px 24px;max-width:1100px;margin:0 auto;gap:12px}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none;min-width:0}
+.brand .om{
+  flex:0 0 auto;width:42px;height:42px;border-radius:50%;
+  background:radial-gradient(circle at 35% 30%, var(--gold-soft), var(--gold) 60%, #b57d0e);
+  display:flex;align-items:center;justify-content:center;
+  font-family:var(--tamil);font-weight:800;font-size:22px;color:var(--maroon);
+  box-shadow:0 0 14px rgba(232,168,29,.45);
+}
+.brand-name{color:var(--cream);font-family:var(--display);font-size:1rem;line-height:1.25}
+.brand-name small{display:block;font-family:var(--tamil);font-size:.72rem;color:var(--gold-soft);letter-spacing:.04em}
+.nav-right{display:flex;align-items:center}
+nav ul{display:flex;gap:20px;list-style:none;align-items:center}
+nav ul a{color:var(--cream);text-decoration:none;font-size:.88rem;font-weight:500;letter-spacing:.02em}
+nav ul a:hover,nav ul a:focus-visible{color:var(--gold)}
+.menu-btn{display:none;background:none;border:1px solid var(--gold);color:var(--gold);padding:6px 12px;border-radius:6px;font-size:1rem;cursor:pointer}
+
+/* ---------- Hero ---------- */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(ellipse 90% 60% at 50% 110%, rgba(232,168,29,.28), transparent 60%),
+    linear-gradient(180deg,#2B070B 0%, var(--maroon) 55%, #5C1119 100%);
+  color:var(--cream);
+  text-align:center;
+  padding:84px 24px 0;
+}
+.hero .tamil-title{
+  font-family:var(--tamil);font-weight:800;
+  font-size:clamp(1.5rem,4vw,2.6rem);
+  color:var(--gold);letter-spacing:.02em;
+  text-shadow:0 0 24px rgba(232,168,29,.35);
+}
+.hero h1{
+  font-family:var(--display);font-weight:400;
+  font-size:clamp(1.9rem,5.2vw,3.4rem);
+  margin:10px auto 14px;max-width:860px;line-height:1.2;
+}
+.hero h1 [lang="ta"]{font-family:var(--tamil);font-weight:800}
+.hero .place{
+  font-size:clamp(.95rem,2vw,1.1rem);color:var(--gold-soft);
+  letter-spacing:.1em;text-transform:uppercase;font-weight:500;
+}
+.hero .invocation{
+  margin:26px auto 0;max-width:600px;font-style:italic;color:#F4E4C6;opacity:.92;
+}
+.fest-banner{
+  margin:28px auto 0;max-width:660px;
+  background:rgba(232,168,29,.12);border:1.5px solid var(--gold);
+  border-radius:14px;padding:16px 22px;
+  display:flex;flex-direction:column;gap:4px;align-items:center;
+  box-shadow:0 0 26px rgba(232,168,29,.18);
+}
+.fest-banner .fest-tag{font-family:var(--tamil);font-weight:800;color:var(--gold);letter-spacing:.1em;font-size:.85rem}
+.fest-banner strong{font-family:var(--display);font-weight:400;font-size:1.25rem;color:var(--cream)}
+.fest-banner strong [lang="ta"]{font-family:var(--tamil);font-weight:800}
+.fest-banner .fest-days{font-size:.9rem;color:var(--gold-soft)}
+.fest-banner a{color:var(--gold);font-weight:700;font-size:.88rem;text-decoration:none;margin-top:4px}
+.fest-banner a:hover{text-decoration:underline}
+.hero-cta{margin:32px 0 46px;display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
+.btn{
+  display:inline-block;padding:12px 28px;border-radius:999px;
+  text-decoration:none;font-weight:700;font-size:.95rem;letter-spacing:.03em;
+  transition:transform .15s ease, box-shadow .15s ease;
+}
+.btn:hover{transform:translateY(-2px)}
+.btn-gold{background:linear-gradient(135deg,var(--gold-soft),var(--gold));color:var(--maroon);box-shadow:0 4px 18px rgba(232,168,29,.4)}
+.btn-line{border:1.5px solid var(--gold-soft);color:var(--gold-soft)}
+.gopuram-wrap{position:relative;margin-top:8px}
+.gopuram-wrap svg{display:block;width:100%;height:auto}
+.flame{transform-origin:center bottom;animation:flick 1.6s ease-in-out infinite}
+.flame.f2{animation-duration:1.9s;animation-delay:.3s}
+.flame.f3{animation-duration:1.4s;animation-delay:.6s}
+@keyframes flick{
+  0%,100%{transform:scaleY(1) scaleX(1)}
+  30%{transform:scaleY(1.18) scaleX(.92)}
+  60%{transform:scaleY(.9) scaleX(1.06)}
+}
+@media (prefers-reduced-motion:reduce){.flame{animation:none}}
+
+/* ---------- Kolam divider ---------- */
+.kolam{display:flex;justify-content:center;gap:14px;padding:34px 0}
+.kolam span{width:8px;height:8px;border-radius:50%;background:var(--vermilion);opacity:.85}
+.kolam span:nth-child(odd){background:var(--gold)}
+.kolam span:nth-child(4){width:12px;height:12px;transform:rotate(45deg);border-radius:2px}
+
+/* ---------- Sections ---------- */
+section{padding:56px 0}
+.eyebrow{
+  font-family:var(--tamil);font-weight:600;color:var(--vermilion);
+  letter-spacing:.1em;text-transform:uppercase;font-size:.8rem;
+}
+h2{font-family:var(--display);font-weight:400;font-size:clamp(1.6rem,3.4vw,2.3rem);color:var(--maroon);margin:6px 0 18px;line-height:1.3}
+h2 [lang="ta"]{font-family:var(--tamil);font-weight:800}
+.two-col{display:grid;grid-template-columns:1.1fr .9fr;gap:44px;align-items:start}
+.card{
+  background:#fff;border:1px solid #EAD9BC;border-radius:14px;
+  padding:26px 26px 22px;box-shadow:0 2px 10px rgba(74,14,20,.05);
+}
+.card h3{font-family:var(--display);color:var(--maroon);font-size:1.2rem;margin-bottom:8px}
+.card h3 [lang="ta"]{font-family:var(--tamil);font-weight:800}
+
+/* Deity panel */
+.deity-panel{
+  background:linear-gradient(160deg,#5C1119, var(--maroon));
+  border-radius:18px;color:var(--cream);padding:34px 30px;
+  border:1px solid rgba(232,168,29,.4);
+}
+.deity-panel h3{font-family:var(--display);color:var(--gold);font-size:1.4rem;margin-bottom:10px}
+.deity-panel p{color:#F1E3C8;font-size:.98rem}
+.deity-panel .tamil-line{font-family:var(--tamil);color:var(--gold-soft);font-weight:600;margin-bottom:14px}
+
+/* ---------- Puja times ---------- */
+.puja{background:linear-gradient(180deg,#FDF8EE, var(--cream))}
+.time-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px;margin-top:8px}
+.time-card{border-top:4px solid var(--gold);background:#fff;border-radius:0 0 14px 14px;padding:22px;border-left:1px solid #EAD9BC;border-right:1px solid #EAD9BC;border-bottom:1px solid #EAD9BC}
+.time-card h3{font-family:var(--tamil);font-weight:800;color:var(--maroon);font-size:1.05rem}
+.time-card .time{font-family:var(--display);font-size:1.5rem;color:var(--vermilion);margin:6px 0}
+.time-card p{font-size:.9rem;color:#6b4a44}
+.note{font-size:.85rem;color:#7a5a4d;margin-top:16px;font-style:italic}
+
+/* ---------- Festivals ---------- */
+.festival-list{display:grid;gap:14px;margin-top:10px}
+.festival{
+  display:grid;grid-template-columns:120px 1fr;gap:20px;align-items:center;
+  background:#fff;border:1px solid #EAD9BC;border-left:5px solid var(--vermilion);
+  border-radius:12px;padding:18px 22px;
+}
+.festival:nth-child(even){border-left-color:var(--gold)}
+.festival .month{
+  font-family:var(--tamil);font-weight:800;color:var(--maroon);
+  font-size:.95rem;text-align:center;line-height:1.3;
+}
+.festival .month em{display:block;font-style:normal;font-size:.75rem;color:var(--vermilion);font-weight:600}
+.festival h3{font-family:var(--display);font-size:1.15rem;color:var(--maroon)}
+.festival h3 [lang="ta"]{font-family:var(--tamil);font-weight:800}
+.festival p{font-size:.92rem;color:#5d3f39}
+
+/* ---------- Announcements ---------- */
+.announce{background:var(--maroon);color:var(--cream)}
+.announce h2{color:var(--gold)}
+.announce-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:20px;margin-top:10px}
+.announce-card{background:rgba(255,255,255,.06);border:1px solid rgba(232,168,29,.35);border-radius:14px;padding:24px}
+.announce-card .date{font-family:var(--tamil);font-weight:600;color:var(--gold-soft);font-size:.8rem;letter-spacing:.08em;text-transform:uppercase}
+.announce-card h3{font-family:var(--display);font-size:1.15rem;color:var(--cream);margin:8px 0 8px}
+.announce-card h3 [lang="ta"]{font-family:var(--tamil);font-weight:800}
+.announce-card p{font-size:.92rem;color:#EBD9BB}
+
+/* ---------- Sponsors ---------- */
+.sponsors{background:linear-gradient(180deg,#FDF8EE,var(--cream))}
+.sponsor-group{margin-top:26px}
+.sponsor-group>h3{
+  font-family:var(--tamil);font-weight:800;color:var(--maroon);
+  font-size:1.05rem;letter-spacing:.04em;
+  display:flex;align-items:center;gap:12px;margin-bottom:14px;flex-wrap:wrap;
+}
+.sponsor-group>h3::after{content:"";flex:1;height:2px;background:linear-gradient(90deg,var(--gold),transparent);min-width:40px}
+.sponsor-group>h3 .day-tag{
+  background:var(--vermilion);color:#fff;font-size:.72rem;font-weight:700;
+  padding:3px 10px;border-radius:999px;letter-spacing:.06em;
+}
+.sponsor-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:14px}
+.sponsor-item{
+  background:#fff;border:1px solid #EAD9BC;border-radius:12px;
+  padding:16px 18px;display:flex;gap:12px;align-items:flex-start;
+}
+.sponsor-item .mark{
+  flex:0 0 auto;width:30px;height:30px;border-radius:50%;
+  background:radial-gradient(circle at 35% 30%,var(--gold-soft),var(--gold));
+  display:flex;align-items:center;justify-content:center;
+  font-size:.95rem;color:var(--maroon);
+}
+.sponsor-item h4{font-family:var(--body);font-weight:700;color:var(--maroon);font-size:.95rem;margin-bottom:2px}
+.sponsor-item p{font-size:.88rem;color:#5d3f39;line-height:1.5}
+.sponsor-item p strong{color:var(--vermilion)}
+.sponsor-thanks{
+  margin-top:30px;text-align:center;background:#fff;
+  border:2px dashed var(--gold);border-radius:14px;padding:22px 24px;
+}
+.sponsor-thanks .tamil-line{font-family:var(--tamil);font-weight:800;color:var(--vermilion);font-size:1.05rem}
+.sponsor-thanks p{font-size:.92rem;color:#5d3f39}
+
+/* ---------- Donations ---------- */
+.donate-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:20px;margin-top:10px}
+.donate-card{text-align:center;padding:30px 24px}
+.donate-card .icon{font-size:2rem;margin-bottom:10px}
+.bank-box{
+  margin-top:30px;background:#fff;border:2px dashed var(--gold);
+  border-radius:14px;padding:26px;text-align:center;
+}
+.bank-box strong{color:var(--maroon)}
+
+/* ---------- Contact ---------- */
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:34px;align-items:start}
+.contact-list{list-style:none;display:grid;gap:14px;margin-top:10px}
+.contact-list li{display:flex;gap:12px;align-items:flex-start}
+.contact-list .ic{color:var(--vermilion);font-size:1.1rem;line-height:1.6}
+.map-ph{
+  border-radius:14px;overflow:hidden;border:1px solid #EAD9BC;
+  background:linear-gradient(135deg,#efe2c8,#f7edd8);
+  min-height:280px;display:flex;align-items:center;justify-content:center;
+  color:#8a6a52;font-size:.95rem;text-align:center;padding:20px;
+}
+
+/* ---------- Footer ---------- */
+footer{background:#2B070B;color:#D8BE95;text-align:center;padding:34px 24px;font-size:.88rem}
+footer .tamil-foot{font-family:var(--tamil);color:var(--gold);font-weight:600;margin-bottom:8px}
+
+/* ---------- Responsive ---------- */
+@media(max-width:860px){
+  .two-col,.contact-grid{grid-template-columns:1fr}
+  nav ul{
+    display:none;position:absolute;top:100%;left:0;right:0;
+    background:var(--maroon);flex-direction:column;padding:16px 24px;gap:16px;
+    border-bottom:2px solid var(--gold);align-items:flex-start;
+  }
+  nav ul.open{display:flex}
+  .menu-btn{display:block}
+  .festival{grid-template-columns:1fr;gap:8px}
+  .festival .month{text-align:left}
+  .brand-name{font-size:.85rem}
+}
+:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+</style>
+</head>
+<body data-lang="ta">
+
+<header>
+  <div class="nav">
+    <a class="brand" href="#top">
+      <span class="om" aria-hidden="true">ௐ</span>
+      <span class="brand-name">
+        <span class="L" lang="ta">ஸ்ரீ மகா மாரியம்மன் திருக்கோவில்</span>
+        <span class="L" lang="en">Sri Maha Mariamman Temple</span>
+        <span class="L" lang="ms">Kuil Sri Maha Mariamman</span>
+        <small>
+          <span class="L" lang="ta">Ladang Chembong · Rembau</span>
+          <span class="L" lang="en">லாடங் செம்போங் · Ladang Chembong · Rembau</span>
+          <span class="L" lang="ms">Ladang Chembong · Rembau</span>
+        </small>
+      </span>
+    </a>
+    <div class="nav-right">
+      <nav aria-label="Main">
+        <button class="menu-btn" aria-expanded="false" aria-controls="menu" onclick="toggleMenu(this)">☰</button>
+        <ul id="menu">
+          <li><a href="#about"><span class="L" lang="ta">ஆலயம்</span><span class="L" lang="en">About</span><span class="L" lang="ms">Tentang</span></a></li>
+          <li><a href="#puja"><span class="L" lang="ta">வழிபாடு</span><span class="L" lang="en">Puja Times</span><span class="L" lang="ms">Sembahyang</span></a></li>
+          <li><a href="#festivals"><span class="L" lang="ta">திருவிழாக்கள்</span><span class="L" lang="en">Festivals</span><span class="L" lang="ms">Perayaan</span></a></li>
+          <li><a href="#announcements"><span class="L" lang="ta">அறிவிப்புகள்</span><span class="L" lang="en">News</span><span class="L" lang="ms">Pengumuman</span></a></li>
+          <li><a href="#sponsors"><span class="L" lang="ta">நன்கொடையாளர்கள்</span><span class="L" lang="en">Sponsors</span><span class="L" lang="ms">Penaja</span></a></li>
+          <li><a href="#donate"><span class="L" lang="ta">நன்கொடை</span><span class="L" lang="en">Donate</span><span class="L" lang="ms">Derma</span></a></li>
+          <li><a href="#contact"><span class="L" lang="ta">தொடர்பு</span><span class="L" lang="en">Contact</span><span class="L" lang="ms">Hubungi</span></a></li>
+        </ul>
+      </nav>
+      <div class="lang-switch" role="group" aria-label="Language">
+        <button class="active" data-setlang="ta" onclick="setLang('ta',this)">தமிழ்</button>
+        <button data-setlang="en" onclick="setLang('en',this)">EN</button>
+        <button data-setlang="ms" onclick="setLang('ms',this)">BM</button>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+<!-- ================= HERO ================= -->
+<section class="hero" style="padding-top:84px;padding-bottom:0">
+  <p class="tamil-title">ஓம் சக்தி</p>
+  <h1>
+    <span class="L" lang="ta">ஸ்ரீ மகா மாரியம்மன் திருக்கோவில்</span>
+    <span class="L" lang="en">Sri Maha Mariamman Temple</span>
+    <span class="L" lang="ms">Kuil Sri Maha Mariamman</span>
+  </h1>
+  <p class="place">
+    <span class="L" lang="ta">லாடங் செம்போங் · ரெம்பாவ் · நெகிரி செம்பிலான்</span>
+    <span class="L" lang="en">Ladang Chembong · Rembau · Negeri Sembilan</span>
+    <span class="L" lang="ms">Ladang Chembong · Rembau · Negeri Sembilan</span>
+  </p>
+  <p class="invocation">
+    <span class="L" lang="ta">"ஓம் சக்தி — இங்கு வரும் அனைவருக்கும் அன்னையின் அருளும், நலமும், பாதுகாப்பும் கிடைக்கட்டும்."</span>
+    <span class="L" lang="en">"Om Sakthi — may the Mother's grace of rain, healing and protection be upon all who enter."</span>
+    <span class="L" lang="ms">"Om Sakthi — semoga rahmat, kesihatan dan perlindungan Ibu melimpahi semua yang hadir."</span>
+  </p>
+  <div class="fest-banner">
+    <span class="fest-tag">திருவிழா 2026</span>
+    <strong>
+      <span class="L" lang="ta">வருடாந்திர திருவிழா · 10 – 12 ஜூலை 2026</span>
+      <span class="L" lang="en">Annual Thiruvizha · 10 – 12 July 2026</span>
+      <span class="L" lang="ms">Perayaan Tahunan Kuil · 10 – 12 Julai 2026</span>
+    </strong>
+    <span class="fest-days">
+      <span class="L" lang="ta">காப்பு கட்டுதல் · திருவிழா · மஞ்சள் நீராடல்</span>
+      <span class="L" lang="en">Kaappu Kattutal · Thiruvizha · Manjal Neeradal</span>
+      <span class="L" lang="ms">Kaappu Kattutal · Thiruvizha · Manjal Neeradal</span>
+    </span>
+    <a href="#announcements">
+      <span class="L" lang="ta">நிகழ்ச்சி நிரல் →</span>
+      <span class="L" lang="en">View programme →</span>
+      <span class="L" lang="ms">Lihat aturcara →</span>
+    </a>
+  </div>
+  <div class="hero-cta">
+    <a class="btn btn-gold" href="#puja">
+      <span class="L" lang="ta">வழிபாட்டு நேரம்</span>
+      <span class="L" lang="en">View Puja Times</span>
+      <span class="L" lang="ms">Waktu Sembahyang</span>
+    </a>
+    <a class="btn btn-line" href="#donate">
+      <span class="L" lang="ta">கோவிலுக்கு உதவுங்கள்</span>
+      <span class="L" lang="en">Support the Temple</span>
+      <span class="L" lang="ms">Sokong Kuil</span>
+    </a>
+  </div>
+
+  <!-- Gopuram silhouette with deepam flames -->
+  <div class="gopuram-wrap" aria-hidden="true">
+    <svg viewBox="0 0 1200 260" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMax slice">
+      <defs>
+        <linearGradient id="glow" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0" stop-color="#F2CE7B" stop-opacity=".55"/>
+          <stop offset="1" stop-color="#E8A81D" stop-opacity="0"/>
+        </linearGradient>
+      </defs>
+      <ellipse cx="600" cy="250" rx="420" ry="150" fill="url(#glow)"/>
+      <g fill="#1C0407">
+        <rect x="470" y="200" width="260" height="60"/>
+        <rect x="490" y="160" width="220" height="44"/>
+        <rect x="510" y="124" width="180" height="40"/>
+        <rect x="532" y="92" width="136" height="36"/>
+        <rect x="552" y="64" width="96" height="32"/>
+        <rect x="572" y="42" width="56" height="26"/>
+        <circle cx="586" cy="34" r="6"/>
+        <circle cx="600" cy="28" r="7"/>
+        <circle cx="614" cy="34" r="6"/>
+        <rect x="583" y="34" width="6" height="10"/>
+        <rect x="597" y="28" width="6" height="14"/>
+        <rect x="611" y="34" width="6" height="10"/>
+        <rect x="60" y="226" width="410" height="34"/>
+        <rect x="730" y="226" width="410" height="34"/>
+        <rect x="140" y="204" width="16" height="26"/>
+        <rect x="260" y="204" width="16" height="26"/>
+        <rect x="380" y="204" width="16" height="26"/>
+        <rect x="804" y="204" width="16" height="26"/>
+        <rect x="924" y="204" width="16" height="26"/>
+        <rect x="1044" y="204" width="16" height="26"/>
+      </g>
+      <g>
+        <g transform="translate(148,196)"><path class="flame" d="M0 0 C -4 -8 0 -14 0 -18 C 0 -14 4 -8 0 0 Z" fill="#F2CE7B"/></g>
+        <g transform="translate(388,196)"><path class="flame f2" d="M0 0 C -4 -8 0 -14 0 -18 C 0 -14 4 -8 0 0 Z" fill="#E8A81D"/></g>
+        <g transform="translate(812,196)"><path class="flame f3" d="M0 0 C -4 -8 0 -14 0 -18 C 0 -14 4 -8 0 0 Z" fill="#F2CE7B"/></g>
+        <g transform="translate(1052,196)"><path class="flame" d="M0 0 C -4 -8 0 -14 0 -18 C 0 -14 4 -8 0 0 Z" fill="#E8A81D"/></g>
+      </g>
+    </svg>
+  </div>
+</section>
+
+<div class="kolam" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div>
+
+<!-- ================= ABOUT ================= -->
+<section id="about">
+  <div class="container two-col">
+    <div>
+      <p class="eyebrow">
+        <span class="L" lang="ta">எங்கள் ஆலயம்</span>
+        <span class="L" lang="en">Our Temple</span>
+        <span class="L" lang="ms">Kuil Kami</span>
+      </p>
+      <h2>
+        <span class="L" lang="ta">நூற்றாண்டுக்கும் மேலான அம்மன் அருள், செம்போங்கில்</span>
+        <span class="L" lang="en">Over a Century of Amman's Grace in Chembong</span>
+        <span class="L" lang="ms">Lebih Satu Abad Rahmat Amman di Chembong</span>
+      </h2>
+      <p class="L" lang="ta">நூறு ஆண்டுகளுக்கும் மேலாக, லாடங் செம்போங் ஸ்ரீ மகா மாரியம்மன் திருக்கோவில், ரெம்பாவ், நெகிரி செம்பிலான் இந்து சமூகத்திற்கு சேவை செய்து வருகிறது. தோட்டத் தொழிலாளர்களால் எளிமையாக அமைக்கப்பட்ட இச்சிறு ஆலயம், தலைமுறைகள் கடந்து, நம்பிக்கை, பண்பாடு, சமூக ஒற்றுமையின் மையமாக வளர்ந்துள்ளது.</p>
+      <p class="L" lang="en">For more than <strong>100 years</strong>, Sri Maha Mariamman Temple, Ladang Chembong, has served the Hindu community of Rembau, Negeri Sembilan. What began as a humble shrine built by estate workers has grown through generations into a living centre of faith, culture and community — a place where families gather for daily worship, festivals, and the milestones of life.</p>
+      <p class="L" lang="ms">Selama lebih <strong>100 tahun</strong>, Kuil Sri Maha Mariamman, Ladang Chembong telah berkhidmat kepada masyarakat Hindu di Rembau, Negeri Sembilan. Bermula sebagai kuil kecil yang dibina oleh pekerja ladang, ia telah berkembang menjadi pusat kepercayaan, budaya dan komuniti sepanjang beberapa generasi.</p>
+      <br>
+      <p class="L" lang="ta">ஒரு நூற்றாண்டு மாற்றங்களைக் கடந்தும், நம் முன்னோர்கள் தமிழ்நாட்டிலிருந்து கொண்டு வந்த மரபுகளை — தினசரி பூஜை, அபிஷேகம், அன்னதானம், மற்றும் மலேசியா முழுவதிலிருந்தும் பக்தர்களை செம்போங்கிற்கு அழைக்கும் வருடாந்திர திருவிழா — இவ்வாலயம் தொடர்ந்து காத்து வருகிறது.</p>
+      <p class="L" lang="en">Through a century of change, the temple has faithfully continued the traditions carried from Tamil Nadu by our forefathers: daily pujas, abhishegam, annadhanam (free meals), and the grand annual Thiruvizha that brings devotees home to Chembong from across Malaysia.</p>
+      <p class="L" lang="ms">Sepanjang satu abad, kuil ini terus mengekalkan tradisi yang dibawa nenek moyang kami dari Tamil Nadu: sembahyang harian, abhishegam, annadhanam (jamuan percuma), dan Thiruvizha tahunan yang menghimpunkan penganut dari seluruh Malaysia di Chembong.</p>
+    </div>
+    <aside class="deity-panel">
+      <p class="tamil-line">
+        <span class="L" lang="ta">அருள்மிகு மாரியம்மன் — மழை மற்றும் நலம் அருளும் அன்னை</span>
+        <span class="L" lang="en">அருள்மிகு மாரியம்மன் — The Mother of Rain &amp; Healing</span>
+        <span class="L" lang="ms">அருள்மிகு மாரியம்மன் — Ibu Hujan &amp; Penyembuhan</span>
+      </p>
+      <h3>
+        <span class="L" lang="ta">ஸ்ரீ மகா மாரியம்மன்</span>
+        <span class="L" lang="en">Sri Maha Mariamman</span>
+        <span class="L" lang="ms">Sri Maha Mariamman</span>
+      </h3>
+      <p class="L" lang="ta">மாரியம்மன் தமிழ் மக்களின் அன்பான கிராம தேவதை — மழை அருள்பவள், நோய் தீர்ப்பவள், தன் குழந்தைகளை காக்கும் வீரத்தாய். நலம், செல்வம், மகப்பேறு, பாதுகாப்பு வேண்டி பக்தர்கள் அன்னையை வழிபடுகின்றனர்.</p>
+      <p class="L" lang="en">Mariamman is the beloved village Mother-Goddess of the Tamil people — the giver of rain, the healer of disease, and the fierce protector of her children. Devotees seek her blessings for health, prosperity, fertility and protection from harm.</p>
+      <p class="L" lang="ms">Mariamman ialah Dewi Ibu yang disayangi masyarakat Tamil — pemberi hujan, penyembuh penyakit, dan pelindung anak-anaknya. Penganut memohon restu untuk kesihatan, kemakmuran dan perlindungan.</p>
+      <br>
+      <p class="L" lang="ta">இவ்வாலயத்தில் வாராந்திர அபிஷேகம், திருவிழா காலங்களில் காவடி மற்றும் பால்குடம், ஆடி மாத சிறப்பு வழிபாடுகள் நடைபெறுகின்றன.</p>
+      <p class="L" lang="en">Worship of Amman at this temple includes weekly abhishegam, kavadi and paal kudam offerings during festival seasons, and special prayers during the Tamil month of Aadi.</p>
+      <p class="L" lang="ms">Ibadat di kuil ini merangkumi abhishegam mingguan, persembahan kavadi dan paal kudam semasa musim perayaan, serta sembahyang khas pada bulan Aadi.</p>
+    </aside>
+  </div>
+</section>
+
+<div class="kolam" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div>
+
+<!-- ================= PUJA TIMES ================= -->
+<section id="puja" class="puja">
+  <div class="container">
+    <p class="eyebrow">
+      <span class="L" lang="ta">வழிபாட்டு நேரம்</span>
+      <span class="L" lang="en">Worship Schedule</span>
+      <span class="L" lang="ms">Jadual Sembahyang</span>
+    </p>
+    <h2>
+      <span class="L" lang="ta">தினசரி வழிபாட்டு நேரம்</span>
+      <span class="L" lang="en">Daily Puja Times</span>
+      <span class="L" lang="ms">Waktu Sembahyang Harian</span>
+    </h2>
+    <div class="time-grid">
+      <div class="time-card">
+        <h3><span class="L" lang="ta">காலை வழிபாடு</span><span class="L" lang="en">Morning Puja</span><span class="L" lang="ms">Sembahyang Pagi</span></h3>
+        <p class="time">7.00 AM – 12.00 PM</p>
+        <p class="L" lang="ta">விளக்கு பூஜையுடன் ஆலயம் திறக்கப்படும். காலை முழுவதும் அர்ச்சனை உண்டு.</p>
+        <p class="L" lang="en">Temple opens with Vilakku puja. Archanai available throughout the morning.</p>
+        <p class="L" lang="ms">Kuil dibuka dengan Vilakku puja. Archanai tersedia sepanjang pagi.</p>
+      </div>
+      <div class="time-card">
+        <h3><span class="L" lang="ta">மாலை வழிபாடு</span><span class="L" lang="en">Evening Puja</span><span class="L" lang="ms">Sembahyang Petang</span></h3>
+        <p class="time">6.00 PM – 9.00 PM</p>
+        <p class="L" lang="ta">மாலை தீபாராதனை. அர்ச்சனை மற்றும் பிரசாதத்திற்கு பக்தர்கள் வரவேற்கப்படுகிறார்கள்.</p>
+        <p class="L" lang="en">Evening deeparadhanai. Devotees welcome for archanai and prasadam.</p>
+        <p class="L" lang="ms">Deeparadhanai petang. Penganut dialu-alukan untuk archanai dan prasadam.</p>
+      </div>
+      <div class="time-card">
+        <h3><span class="L" lang="ta">வெள்ளிக்கிழமை சிறப்பு</span><span class="L" lang="en">Friday Special</span><span class="L" lang="ms">Khas Hari Jumaat</span></h3>
+        <p class="time">6.30 PM – 9.30 PM</p>
+        <p class="L" lang="ta">அம்மனுக்கு சிறப்பு அபிஷேகம் மற்றும் அலங்காரம், தொடர்ந்து அன்னதானம்.</p>
+        <p class="L" lang="en">Special abhishegam and alangaram for Amman, followed by annadhanam.</p>
+        <p class="L" lang="ms">Abhishegam dan alangaram khas untuk Amman, diikuti annadhanam.</p>
+      </div>
+      <div class="time-card">
+        <h3><span class="L" lang="ta">பௌர்ணமி</span><span class="L" lang="en">Full Moon Day</span><span class="L" lang="ms">Hari Bulan Purnama</span></h3>
+        <p class="time">7.00 PM</p>
+        <p class="L" lang="ta">பௌர்ணமி பூஜை மற்றும் சிறப்பு வழிபாடு. அனைத்து பக்தர்களும் அழைக்கப்படுகிறார்கள்.</p>
+        <p class="L" lang="en">Pournami puja and special prayers. All devotees are invited.</p>
+        <p class="L" lang="ms">Pournami puja dan sembahyang khas. Semua penganut dijemput hadir.</p>
+      </div>
+    </div>
+    <p class="note">
+      <span class="L" lang="ta">* காட்டப்பட்டுள்ள நேரங்கள் மாதிரி — கோவில் குழுவுடன் உறுதி செய்த பின் புதுப்பிக்கப்படும்.</span>
+      <span class="L" lang="en">* Times shown are placeholders — confirm with the temple committee and I will update them.</span>
+      <span class="L" lang="ms">* Waktu yang dipaparkan adalah sementara — akan dikemas kini selepas pengesahan jawatankuasa kuil.</span>
+    </p>
+  </div>
+</section>
+
+<div class="kolam" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div>
+
+<!-- ================= FESTIVALS ================= -->
+<section id="festivals">
+  <div class="container">
+    <p class="eyebrow">
+      <span class="L" lang="ta">திருவிழா நாட்காட்டி</span>
+      <span class="L" lang="en">Festival Calendar</span>
+      <span class="L" lang="ms">Kalendar Perayaan</span>
+    </p>
+    <h2>
+      <span class="L" lang="ta">எங்கள் ஆலய திருவிழாக்கள்</span>
+      <span class="L" lang="en">Festivals at Our Temple</span>
+      <span class="L" lang="ms">Perayaan di Kuil Kami</span>
+    </h2>
+    <div class="festival-list">
+      <div class="festival">
+        <div class="month">தை<em><span class="L" lang="ta">ஜன – பிப்</span><span class="L" lang="en">Jan – Feb</span><span class="L" lang="ms">Jan – Feb</span></em></div>
+        <div>
+          <h3><span class="L" lang="ta">தைப்பூசம்</span><span class="L" lang="en">Thai Poosam</span><span class="L" lang="ms">Thai Poosam</span></h3>
+          <p class="L" lang="ta">நேர்த்திக்கடன் நிறைவேற்ற காவடி மற்றும் பால்குடம், அம்மனுக்கு சிறப்பு அபிஷேகம்.</p>
+          <p class="L" lang="en">Kavadi and paal kudam offerings in fulfilment of vows, with special abhishegam for Amman.</p>
+          <p class="L" lang="ms">Persembahan kavadi dan paal kudam bagi menunaikan nazar, dengan abhishegam khas.</p>
+        </div>
+      </div>
+      <div class="festival">
+        <div class="month">பங்குனி<em><span class="L" lang="ta">மார் – ஏப்</span><span class="L" lang="en">Mar – Apr</span><span class="L" lang="ms">Mac – Apr</span></em></div>
+        <div>
+          <h3><span class="L" lang="ta">பங்குனி உத்திரம்</span><span class="L" lang="en">Panguni Uthiram</span><span class="L" lang="ms">Panguni Uthiram</span></h3>
+          <p class="L" lang="ta">பங்குனி பௌர்ணமியை முன்னிட்டு சிறப்பு வழிபாடுகள்.</p>
+          <p class="L" lang="en">Special prayers and processions marking the auspicious Panguni full moon.</p>
+          <p class="L" lang="ms">Sembahyang khas sempena bulan purnama Panguni.</p>
+        </div>
+      </div>
+      <div class="festival" style="border-left-color:var(--gold);background:#FFF9EC">
+        <div class="month">திருவிழா<em><span class="L" lang="ta">10 – 12 ஜூலை</span><span class="L" lang="en">10 – 12 July</span><span class="L" lang="ms">10 – 12 Julai</span></em></div>
+        <div>
+          <h3><span class="L" lang="ta">வருடாந்திர திருவிழா — 2026</span><span class="L" lang="en">Annual Thiruvizha (Temple Festival) — 2026</span><span class="L" lang="ms">Thiruvizha Tahunan — 2026</span></h3>
+          <p class="L" lang="ta">நூற்றாண்டு கடந்த நம் ஆலயத்தின் மாபெரும் திருவிழா: <strong>10 ஜூலை — காப்பு கட்டுதல்</strong>, <strong>11 ஜூலை — திருவிழா</strong>, <strong>12 ஜூலை — மஞ்சள் நீராடல்</strong>. மலேசியா முழுவதிலிருந்தும் பக்தர்கள் செம்போங் திரும்பும் மூன்று புனித நாட்கள்.</p>
+          <p class="L" lang="en">The grand annual festival of our century-old temple: <strong>Kaappu Kattutal</strong> on 10 July, the main <strong>Thiruvizha</strong> on 11 July, and <strong>Manjal Neeradal</strong> on 12 July. Devotees from across Malaysia return home to Chembong for these three sacred days.</p>
+          <p class="L" lang="ms">Perayaan tahunan terbesar kuil kami: <strong>Kaappu Kattutal</strong> pada 10 Julai, <strong>Thiruvizha</strong> pada 11 Julai, dan <strong>Manjal Neeradal</strong> pada 12 Julai. Penganut dari seluruh Malaysia pulang ke Chembong untuk tiga hari suci ini.</p>
+        </div>
+      </div>
+      <div class="festival">
+        <div class="month">ஆடி<em><span class="L" lang="ta">ஜூலை – ஆக</span><span class="L" lang="en">Jul – Aug</span><span class="L" lang="ms">Jul – Ogos</span></em></div>
+        <div>
+          <h3><span class="L" lang="ta">ஆடி மாத வழிபாடு</span><span class="L" lang="en">Aadi Month Prayers</span><span class="L" lang="ms">Sembahyang Bulan Aadi</span></h3>
+          <p class="L" lang="ta">அம்மன் வழிபாட்டிற்கு மிகவும் புனிதமான மாதம் — ஆடி வெள்ளி வழிபாடு, கூழ் படைப்பு, மாவிளக்கு.</p>
+          <p class="L" lang="en">The most sacred month for Amman worship — Aadi Velli (Friday) prayers, koozh offering and maavilakku.</p>
+          <p class="L" lang="ms">Bulan paling suci untuk ibadat Amman — sembahyang Aadi Velli, persembahan koozh dan maavilakku.</p>
+        </div>
+      </div>
+      <div class="festival">
+        <div class="month">புரட்டாசி<em><span class="L" lang="ta">செப் – அக்</span><span class="L" lang="en">Sep – Oct</span><span class="L" lang="ms">Sep – Okt</span></em></div>
+        <div>
+          <h3><span class="L" lang="ta">நவராத்திரி</span><span class="L" lang="en">Navarathiri</span><span class="L" lang="ms">Navarathiri</span></h3>
+          <p class="L" lang="ta">அன்னையை போற்றும் ஒன்பது இரவுகள் — கொலு, தினசரி அலங்காரம், பஜனை, சரஸ்வதி பூஜை.</p>
+          <p class="L" lang="en">Nine nights honouring the Goddess with golu, daily alangaram, bhajans and Saraswathi puja.</p>
+          <p class="L" lang="ms">Sembilan malam memuliakan Dewi dengan golu, alangaram harian, bhajan dan Saraswathi puja.</p>
+        </div>
+      </div>
+      <div class="festival">
+        <div class="month">ஐப்பசி<em><span class="L" lang="ta">அக் – நவ</span><span class="L" lang="en">Oct – Nov</span><span class="L" lang="ms">Okt – Nov</span></em></div>
+        <div>
+          <h3><span class="L" lang="ta">தீபாவளி</span><span class="L" lang="en">Deepavali</span><span class="L" lang="ms">Deepavali</span></h3>
+          <p class="L" lang="ta">ஒளித் திருநாள் — சிறப்பு காலை பூஜை மற்றும் அனைத்து குடும்பங்களுக்கும் ஆசி.</p>
+          <p class="L" lang="en">The festival of lights — special morning puja and blessings for all families.</p>
+          <p class="L" lang="ms">Perayaan cahaya — puja pagi khas dan restu untuk semua keluarga.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= ANNOUNCEMENTS ================= -->
+<section id="announcements" class="announce">
+  <div class="container">
+    <p class="eyebrow" style="color:var(--gold-soft)">
+      <span class="L" lang="ta">அறிவிப்புகள்</span>
+      <span class="L" lang="en">Temple News</span>
+      <span class="L" lang="ms">Berita Kuil</span>
+    </p>
+    <h2>
+      <span class="L" lang="ta">அறிவிப்புகள்</span>
+      <span class="L" lang="en">Announcements</span>
+      <span class="L" lang="ms">Pengumuman</span>
+    </h2>
+    <div class="announce-grid">
+      <div class="announce-card" style="border-color:var(--gold);background:rgba(232,168,29,.14)">
+        <p class="date"><span class="L" lang="ta">10 – 12 ஜூலை 2026</span><span class="L" lang="en">10 – 12 July 2026</span><span class="L" lang="ms">10 – 12 Julai 2026</span></p>
+        <h3><span class="L" lang="ta">வருடாந்திர திருவிழா 2026</span><span class="L" lang="en">Annual Thiruvizha 2026</span><span class="L" lang="ms">Thiruvizha Tahunan 2026</span></h3>
+        <p class="L" lang="ta"><strong>வெள்ளி, 10 ஜூலை</strong> — காப்பு கட்டுதல்<br>
+        <strong>சனி, 11 ஜூலை</strong> — திருவிழா (முக்கிய நாள்)<br>
+        <strong>ஞாயிறு, 12 ஜூலை</strong> — மஞ்சள் நீராடல்<br><br>
+        அனைத்து பக்தர்களும் குடும்பத்துடன் வந்து அம்மன் அருள் பெற அன்புடன் அழைக்கிறோம்.</p>
+        <p class="L" lang="en"><strong>Fri 10 July</strong> — Kaappu Kattutal (காப்பு கட்டுதல்)<br>
+        <strong>Sat 11 July</strong> — Thiruvizha, main festival day (திருவிழா)<br>
+        <strong>Sun 12 July</strong> — Manjal Neeradal (மஞ்சள் நீராடல்)<br><br>
+        All devotees and their families are warmly invited to receive Amman's blessings.</p>
+        <p class="L" lang="ms"><strong>Jum 10 Julai</strong> — Kaappu Kattutal<br>
+        <strong>Sab 11 Julai</strong> — Thiruvizha, hari perayaan utama<br>
+        <strong>Ahad 12 Julai</strong> — Manjal Neeradal<br><br>
+        Semua penganut bersama keluarga dijemput hadir menerima restu Amman.</p>
+      </div>
+      <div class="announce-card">
+        <p class="date"><span class="L" lang="ta">தன்னார்வலர்கள் தேவை</span><span class="L" lang="en">Volunteers Needed</span><span class="L" lang="ms">Sukarelawan Diperlukan</span></p>
+        <h3><span class="L" lang="ta">அன்னதான சேவை</span><span class="L" lang="en">Annadhanam Service</span><span class="L" lang="ms">Khidmat Annadhanam</span></h3>
+        <p class="L" lang="ta">வெள்ளிக்கிழமை மற்றும் திருவிழா நாட்களில் அன்னதானத்திற்கு உதவவோ, நன்கொடை அளிக்கவோ விரும்பும் பக்தர்கள் கோவில் குழுவை தொடர்பு கொள்ளவும்.</p>
+        <p class="L" lang="en">Devotees who wish to volunteer or sponsor annadhanam on Fridays and festival days may contact the temple committee.</p>
+        <p class="L" lang="ms">Penganut yang ingin menjadi sukarelawan atau menaja annadhanam pada hari Jumaat dan hari perayaan boleh menghubungi jawatankuasa kuil.</p>
+      </div>
+      <div class="announce-card">
+        <p class="date"><span class="L" lang="ta">தொடர்ந்து நடைபெறுகிறது</span><span class="L" lang="en">Ongoing</span><span class="L" lang="ms">Berterusan</span></p>
+        <h3><span class="L" lang="ta">கோவில் புனரமைப்பு நிதி</span><span class="L" lang="en">Temple Renovation Fund</span><span class="L" lang="ms">Tabung Pembaikan Kuil</span></h3>
+        <p class="L" lang="ta">நம் ஆலயத்தின் பராமரிப்பு மற்றும் அழகுபடுத்தலுக்கான நன்கொடைகள் வரவேற்கப்படுகின்றன. கீழே உள்ள நன்கொடை பகுதியை பார்க்கவும்.</p>
+        <p class="L" lang="en">Contributions are welcome towards the maintenance and beautification of our temple. See the donations section below.</p>
+        <p class="L" lang="ms">Sumbangan dialu-alukan untuk penyelenggaraan dan pengindahan kuil kami. Lihat bahagian derma di bawah.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= SPONSORS ================= -->
+<section id="sponsors" class="sponsors">
+  <div class="container">
+    <p class="eyebrow">
+      <span class="L" lang="ta">திருவிழா 2026</span>
+      <span class="L" lang="en">Thiruvizha 2026</span>
+      <span class="L" lang="ms">Thiruvizha 2026</span>
+    </p>
+    <h2>
+      <span class="L" lang="ta">திருவிழா நன்கொடையாளர்கள்</span>
+      <span class="L" lang="en">Festival Sponsors</span>
+      <span class="L" lang="ms">Penaja Perayaan</span>
+    </h2>
+    <p class="L" lang="ta">வருடாந்திர திருவிழாவை சிறப்பிக்க உதவும் அன்பான நன்கொடையாளர்களுக்கு கோவில் குழு நன்றியுடன் தலைவணங்குகிறது. அவர்களுக்கும் அவர்களது குடும்பத்தினருக்கும் அம்மன் அருள் என்றும் இருக்கட்டும்.</p>
+    <p class="L" lang="en">With deep gratitude, the temple committee acknowledges the generous devotees whose sponsorships make our Annual Thiruvizha possible. May Amman's blessings be upon them and their families.</p>
+    <p class="L" lang="ms">Dengan penuh penghargaan, jawatankuasa kuil merakamkan terima kasih kepada para penaja yang menjayakan Thiruvizha Tahunan kami. Semoga restu Amman sentiasa bersama mereka sekeluarga.</p>
+
+    <div class="sponsor-group">
+      <h3><span class="L" lang="ta">பொது நன்கொடை</span><span class="L" lang="en">General Sponsorships</span><span class="L" lang="ms">Tajaan Umum</span></h3>
+      <div class="sponsor-grid">
+        <div class="sponsor-item"><span class="mark" aria-hidden="true">🪔</span><div>
+          <h4><span class="L" lang="ta">குடிநீர் (மினரல் வாட்டர்)</span><span class="L" lang="en">Mineral Water</span><span class="L" lang="ms">Air Mineral</span></h4>
+          <p><strong>Mr. Bala (Melaka) &amp; Mr. Appu</strong></p>
+        </div></div>
+        <div class="sponsor-item"><span class="mark" aria-hidden="true">🌺</span><div>
+          <h4><span class="L" lang="ta">மாலை — RM1,000</span><span class="L" lang="en">Malai (Garland) — RM1,000</span><span class="L" lang="ms">Kalungan Bunga (Malai) — RM1,000</span></h4>
+          <p><strong>Mr. &amp; Mrs. Balasubramaniam Santhi</strong></p>
+        </div></div>
+        <div class="sponsor-item"><span class="mark" aria-hidden="true">📜</span><div>
+          <h4><span class="L" lang="ta">கோவில் பத்திரிக்கை</span><span class="L" lang="en">Temple Invitation Notice (Kovil Pattirikkai)</span><span class="L" lang="ms">Notis Jemputan Kuil (Kovil Pattirikkai)</span></h4>
+          <p><strong>Mr. &amp; Mrs. Meenachi &amp; Family</strong></p>
+        </div></div>
+        <div class="sponsor-item"><span class="mark" aria-hidden="true">🍚</span><div>
+          <h4><span class="L" lang="ta">20kg அரிசி &amp; 5kg சமையல் எண்ணெய்</span><span class="L" lang="en">20kg Beras &amp; 5kg Cooking Oil</span><span class="L" lang="ms">20kg Beras &amp; 5kg Minyak Masak</span></h4>
+          <p><strong>Mr. Nathan (Nestlé)</strong></p>
+        </div></div>
+        <div class="sponsor-item"><span class="mark" aria-hidden="true">🥛</span><div>
+          <h4><span class="L" lang="ta">பால் புட்டிகள் — 30</span><span class="L" lang="en">Milk Bottles — 30</span><span class="L" lang="ms">Botol Susu — 30</span></h4>
+          <p><strong>Mr. &amp; Mrs. Ramesh Shamala</strong></p>
+        </div></div>
+        <div class="sponsor-item"><span class="mark" aria-hidden="true">🍚</span><div>
+          <h4><span class="L" lang="ta">50kg அரிசி</span><span class="L" lang="en">50kg Beras</span><span class="L" lang="ms">50kg Beras</span></h4>
+          <p><strong>Mr. &amp; Mrs. Devi Krishnan (G. Rama)</strong></p>
+        </div></div>
+        <div class="sponsor-item"><span class="mark" aria-hidden="true">🧅</span><div>
+          <h4><span class="L" lang="ta">வெங்காயம், பூண்டு &amp; உருளைக்கிழங்கு</span><span class="L" lang="en">Bawang, Bawang Putih &amp; Kentang</span><span class="L" lang="ms">Bawang, Bawang Putih &amp; Kentang</span></h4>
+          <p><strong>Mr. &amp; Mrs. Vijaya Letchumy Veerasamy</strong></p>
+        </div></div>
+        <div class="sponsor-item"><span class="mark" aria-hidden="true">🕉️</span><div>
+          <h4><span class="L" lang="ta">பூஜைப் பொருட்கள்</span><span class="L" lang="en">Pooja Items</span><span class="L" lang="ms">Barangan Puja</span></h4>
+          <p><strong>Pancha Product &amp; Divine</strong></p>
+        </div></div>
+      </div>
+    </div>
+
+    <div class="sponsor-group">
+      <h3><span class="day-tag"><span class="L" lang="ta">வெள்ளி · 10 ஜூலை</span><span class="L" lang="en">Fri · 10 July</span><span class="L" lang="ms">Jum · 10 Julai</span></span>
+        <span class="L" lang="ta">காப்பு கட்டுதல் நாள்</span><span class="L" lang="en">Kaappu Kattutal Day</span><span class="L" lang="ms">Hari Kaappu Kattutal</span></h3>
+      <div class="sponsor-grid">
+        <div class="sponsor-item"><span class="mark" aria-hidden="true">🍛</span><div>
+          <h4><span class="L" lang="ta">இரவு உணவு — இரவு 8.00</span><span class="L" lang="en">Night Food — 8.00 PM</span><span class="L" lang="ms">Makanan Malam — 8.00 Malam</span></h4>
+          <p><strong>Govindasamy Panjavarnam Grandchildren</strong><br><strong>Mr. &amp; Mrs. Balasubramaniam Parvathy</strong></p>
+        </div></div>
+        <div class="sponsor-item"><span class="mark" aria-hidden="true">🥻</span><div>
+          <h4><span class="L" lang="ta">அம்மன் சேலை (2)</span><span class="L" lang="en">Amman Saree (2)</span><span class="L" lang="ms">Saree Amman (2)</span></h4>
+          <p><strong>Mr. &amp; Mrs. G. Rama Family</strong></p>
+        </div></div>
+      </div>
+    </div>
+
+    <div class="sponsor-group">
+      <h3><span class="day-tag"><span class="L" lang="ta">சனி · 11 ஜூலை</span><span class="L" lang="en">Sat · 11 July</span><span class="L" lang="ms">Sab · 11 Julai</span></span>
+        <span class="L" lang="ta">திருவிழா முக்கிய நாள்</span><span class="L" lang="en">Thiruvizha Main Day</span><span class="L" lang="ms">Hari Utama Thiruvizha</span></h3>
+      <div class="sponsor-grid">
+        <div class="sponsor-item"><span class="mark" aria-hidden="true">☕</span><div>
+          <h4><span class="L" lang="ta">காலை பானங்கள் (டீ &amp; காபி) — காலை 10.00</span><span class="L" lang="en">Morning Drinks (High Top Tea &amp; Coffee) — 10.00 AM</span><span class="L" lang="ms">Minuman Pagi (Teh &amp; Kopi) — 10.00 Pagi</span></h4>
+          <p><strong>Pancha Product &amp; Divine</strong></p>
+        </div></div>
+        <div class="sponsor-item"><span class="mark" aria-hidden="true">🥻</span><div>
+          <h4><span class="L" lang="ta">அம்மன் ரத சேலை</span><span class="L" lang="en">Amman Ratham Saree</span><span class="L" lang="ms">Saree Ratham Amman</span></h4>
+          <p><strong>Mr. &amp; Mrs. Ilanggo Amirthavalli Family</strong></p>
+        </div></div>
+      </div>
+    </div>
+
+    <div class="sponsor-thanks">
+      <p class="tamil-line">நன்றி · Nandri · Terima Kasih</p>
+      <p class="L" lang="ta">திருவிழாவிற்கு நன்கொடை அளிக்க விரும்பும் பக்தர்கள் கோவில் தலைவர் அல்லது பொருளாளரை தொடர்பு கொள்ளவும் — கீழே உள்ள தொடர்பு பகுதியை பார்க்கவும். புதிய நன்கொடைகள் உறுதியானதும் இப்பட்டியல் புதுப்பிக்கப்படும்.</p>
+      <p class="L" lang="en">Devotees who wish to sponsor items for the Thiruvizha may contact the Temple President or Treasurer — see the contact section below. This list will be updated as new sponsorships are confirmed.</p>
+      <p class="L" lang="ms">Penganut yang ingin menaja barangan untuk Thiruvizha boleh menghubungi Presiden atau Bendahari kuil — lihat bahagian hubungi di bawah. Senarai ini akan dikemas kini apabila tajaan baharu disahkan.</p>
+    </div>
+  </div>
+</section>
+
+<div class="kolam" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div>
+
+<!-- ================= DONATE ================= -->
+<section id="donate">
+  <div class="container">
+    <p class="eyebrow">
+      <span class="L" lang="ta">சேவை &amp; நன்கொடை</span>
+      <span class="L" lang="en">Seva &amp; Support</span>
+      <span class="L" lang="ms">Khidmat &amp; Sokongan</span>
+    </p>
+    <h2>
+      <span class="L" lang="ta">கோவிலுக்கு உதவுங்கள்</span>
+      <span class="L" lang="en">Support the Temple</span>
+      <span class="L" lang="ms">Sokong Kuil Kami</span>
+    </h2>
+    <p class="L" lang="ta">சிறியதோ பெரியதோ — ஒவ்வொரு நன்கொடையும் நம் ஆலய தீபங்களை தொடர்ந்து ஒளிர வைக்கிறது. பக்தர்கள் கீழ்க்கண்டவற்றிற்கு நன்கொடை அளிக்கலாம்:</p>
+    <p class="L" lang="en">Every contribution — big or small — helps keep the lamps of our temple burning. Devotees may contribute towards:</p>
+    <p class="L" lang="ms">Setiap sumbangan — besar atau kecil — membantu memastikan pelita kuil kami terus menyala. Penganut boleh menyumbang kepada:</p>
+    <div class="donate-grid">
+      <div class="card donate-card">
+        <div class="icon">🪔</div>
+        <h3><span class="L" lang="ta">கோவில் நிதி</span><span class="L" lang="en">Temple Fund</span><span class="L" lang="ms">Tabung Kuil</span></h3>
+        <p class="L" lang="ta">ஆலய பராமரிப்பு, மின்சாரம் மற்றும் தினசரி பூஜை செலவுகள்.</p>
+        <p class="L" lang="en">General maintenance, utilities and daily puja expenses of the temple.</p>
+        <p class="L" lang="ms">Penyelenggaraan am, utiliti dan perbelanjaan puja harian kuil.</p>
+      </div>
+      <div class="card donate-card">
+        <div class="icon">🍛</div>
+        <h3><span class="L" lang="ta">அன்னதானம்</span><span class="L" lang="en">Annadhanam Sponsorship</span><span class="L" lang="ms">Tajaan Annadhanam</span></h3>
+        <p class="L" lang="ta">வெள்ளி, பௌர்ணமி மற்றும் திருவிழா நாட்களில் பக்தர்களுக்கு இலவச உணவு வழங்க.</p>
+        <p class="L" lang="en">Sponsor free meals for devotees on Fridays, Pournami and festival days.</p>
+        <p class="L" lang="ms">Menaja jamuan percuma untuk penganut pada hari Jumaat, Pournami dan hari perayaan.</p>
+      </div>
+      <div class="card donate-card">
+        <div class="icon">🛕</div>
+        <h3><span class="L" lang="ta">திருவிழா நன்கொடை</span><span class="L" lang="en">Festival Sponsorship</span><span class="L" lang="ms">Tajaan Perayaan</span></h3>
+        <p class="L" lang="ta">அபிஷேகம், அலங்காரம் அல்லது திருவிழாவின் ஒரு நாளை நன்கொடையாக ஏற்க.</p>
+        <p class="L" lang="en">Sponsor abhishegam, alangaram or a day of the annual Thiruvizha.</p>
+        <p class="L" lang="ms">Menaja abhishegam, alangaram atau satu hari Thiruvizha tahunan.</p>
+      </div>
+    </div>
+    <div class="bank-box">
+      <p><strong><span class="L" lang="ta">வங்கி பரிமாற்றம் / DuitNow</span><span class="L" lang="en">Bank Transfer / DuitNow</span><span class="L" lang="ms">Pindahan Bank / DuitNow</span></strong></p>
+      <p class="L" lang="ta">கணக்கு பெயர்: <em>(கோவில் குழு கணக்கு பெயர்)</em><br>வங்கி: <em>(வங்கி பெயர்)</em> · கணக்கு எண்: <em>(XXXX-XXXX-XXXX)</em></p>
+      <p class="L" lang="en">Account Name: <em>(Temple committee account name)</em><br>Bank: <em>(Bank name)</em> · Account No: <em>(XXXX-XXXX-XXXX)</em></p>
+      <p class="L" lang="ms">Nama Akaun: <em>(Nama akaun jawatankuasa kuil)</em><br>Bank: <em>(Nama bank)</em> · No. Akaun: <em>(XXXX-XXXX-XXXX)</em></p>
+      <p style="font-size:.85rem;margin-top:8px;color:#7a5a4d">
+        <span class="L" lang="ta">பரிமாற்ற ரசீதை கோவில் குழுவிற்கு WhatsApp செய்யவும் — பதிவு மற்றும் ரசீது வழங்க.</span>
+        <span class="L" lang="en">Please WhatsApp your transfer receipt to the temple committee for record and receipt issuance.</span>
+        <span class="L" lang="ms">Sila WhatsApp resit pindahan anda kepada jawatankuasa kuil untuk rekod dan pengeluaran resit.</span>
+      </p>
+    </div>
+  </div>
+</section>
+
+<div class="kolam" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div>
+
+<!-- ================= CONTACT ================= -->
+<section id="contact">
+  <div class="container contact-grid">
+    <div>
+      <p class="eyebrow">
+        <span class="L" lang="ta">எங்களை அணுக</span>
+        <span class="L" lang="en">Visit Us</span>
+        <span class="L" lang="ms">Kunjungi Kami</span>
+      </p>
+      <h2>
+        <span class="L" lang="ta">இடம் &amp; தொடர்பு</span>
+        <span class="L" lang="en">Location &amp; Contact</span>
+        <span class="L" lang="ms">Lokasi &amp; Hubungi</span>
+      </h2>
+      <ul class="contact-list">
+        <li><span class="ic">📍</span><span>
+          <span class="L" lang="ta">ஸ்ரீ மகா மாரியம்மன் திருக்கோவில்,<br>Ladang Chembong, 71300 Rembau,<br>Negeri Sembilan, Malaysia</span>
+          <span class="L" lang="en">Sri Maha Mariamman Temple,<br>Ladang Chembong, 71300 Rembau,<br>Negeri Sembilan, Malaysia</span>
+          <span class="L" lang="ms">Kuil Sri Maha Mariamman,<br>Ladang Chembong, 71300 Rembau,<br>Negeri Sembilan, Malaysia</span>
+        </span></li>
+        <li><span class="ic">📞</span><span>
+          <strong><span class="L" lang="ta">தலைவர்:</span><span class="L" lang="en">President:</span><span class="L" lang="ms">Presiden:</span></strong> <a href="tel:+60166735006">+60 16-673 5006</a><br>
+          <strong><span class="L" lang="ta">பொருளாளர்:</span><span class="L" lang="en">Treasurer:</span><span class="L" lang="ms">Bendahari:</span></strong> <a href="tel:+60126811528">+60 12-681 1528</a>
+        </span></li>
+        <li><span class="ic">✉️</span><span><em>
+          <span class="L" lang="ta">(கோவில் மின்னஞ்சல் முகவரி)</span>
+          <span class="L" lang="en">(Temple email address)</span>
+          <span class="L" lang="ms">(Alamat e-mel kuil)</span>
+        </em></span></li>
+        <li><span class="ic">🕖</span><span>
+          <span class="L" lang="ta">வழிபாட்டு நேரங்களில் தினமும் திறந்திருக்கும் — மேலே உள்ள அட்டவணையை பார்க்கவும்.</span>
+          <span class="L" lang="en">Open daily during puja hours — see schedule above.</span>
+          <span class="L" lang="ms">Dibuka setiap hari pada waktu sembahyang — lihat jadual di atas.</span>
+        </span></li>
+      </ul>
+    </div>
+    <div class="map-ph">
+      <span>
+        <span class="L" lang="ta">Google Maps வரைபடம் இங்கு இணைக்கப்படும்.<br>கோவிலின் சரியான map pin அனுப்பினால் நேரடி வரைபடத்தை இணைக்கிறேன்.</span>
+        <span class="L" lang="en">Google Maps embed will go here.<br>Share the temple's exact map pin and I will embed the live map.</span>
+        <span class="L" lang="ms">Peta Google Maps akan diletakkan di sini.<br>Kongsikan pin lokasi kuil untuk paparan peta langsung.</span>
+      </span>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <p class="tamil-foot">ஓம் சக்தி · Om Sakthi</p>
+  <p>
+    <span class="L" lang="ta">© 2026 ஸ்ரீ மகா மாரியம்மன் திருக்கோவில், Ladang Chembong, Rembau, Negeri Sembilan.<br>செம்போங் சமூகத்திற்காக பக்தியுடன் உருவாக்கப்பட்டது.</span>
+    <span class="L" lang="en">© 2026 Sri Maha Mariamman Temple, Ladang Chembong, Rembau, Negeri Sembilan.<br>Built with devotion for the Chembong community.</span>
+    <span class="L" lang="ms">© 2026 Kuil Sri Maha Mariamman, Ladang Chembong, Rembau, Negeri Sembilan.<br>Dibina dengan penuh ketaatan untuk komuniti Chembong.</span>
+  </p>
+</footer>
+
+<script>
+var titles = {
+  ta: 'ஸ்ரீ மகா மாரியம்மன் திருக்கோவில் — லாடங் செம்போங், ரெம்பாவ்',
+  en: 'Sri Maha Mariamman Temple — Ladang Chembong, Rembau',
+  ms: 'Kuil Sri Maha Mariamman — Ladang Chembong, Rembau'
+};
+function setLang(lang, btn){
+  document.body.setAttribute('data-lang', lang);
+  document.documentElement.setAttribute('lang', lang);
+  document.title = titles[lang];
+  document.querySelectorAll('.lang-switch button').forEach(function(b){
+    b.classList.toggle('active', b === btn);
+  });
+}
+function toggleMenu(btn){
+  var menu = document.getElementById('menu');
+  var open = menu.classList.toggle('open');
+  btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+}
+document.querySelectorAll('#menu a').forEach(function(a){
+  a.addEventListener('click', function(){
+    document.getElementById('menu').classList.remove('open');
+    document.querySelector('.menu-btn').setAttribute('aria-expanded','false');
+  });
+});
+</script>
+</body>
+</html>
